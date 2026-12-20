@@ -126,3 +126,7 @@ The final report proposes catalogue filters and wishlists to help readers find a
 ## Final report
 
 [Read the BookBridge final report (PDF)](https://drive.google.com/file/d/10DnoWZGKDGEotFLrNiAh6wXh4Trl_qRa/view?usp=sharing)
+
+---
+
+Showcase text and flowcharts © 2026 Lau Wan Jing. All rights reserved.
